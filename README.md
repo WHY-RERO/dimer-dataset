@@ -1,61 +1,61 @@
 <div align="center">
 
-# 📚 Dimer Grup Türkçe Soru–Cevap Veri Seti
+# 📚 Dimer Group Turkish Q&A Dataset
 
-### Kurumsal Dil Modeli İçin İnce Ayar Verisi
+### Fine-Tuning Data for a Corporate Language Model
 
-Dimer Grup ve grup şirketleri (Dimer Mermer, Dimin Madencilik, D Mineral, Difer Enerji, Dirisa İnşaat) hakkında
-**Türkçe, kaynaklı ve denetlenmiş** soru–cevap veri seti. Kurumsal bir dil modelini ince ayar (fine-tuning) ile eğitmek ve ölçmek için hazırlanmıştır.
+A **Turkish, sourced and audited** question–answer dataset about Dimer Group and its companies
+(Dimer Mermer, Dimin Madencilik, D Mineral, Difer Enerji, Dirisa İnşaat). Built to fine-tune and evaluate a corporate language model.
 
-![Dil](https://img.shields.io/badge/dil-Türkçe-E30A17?style=for-the-badge)
-![Biçim](https://img.shields.io/badge/biçim-JSONL-0A66C2?style=for-the-badge)
-![Örnek](https://img.shields.io/badge/örnek-30.889-2EA44F?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/🤗_datasets-uyumlu-FFD21E?style=for-the-badge)
+![Language](https://img.shields.io/badge/language-Turkish-E30A17?style=for-the-badge)
+![Format](https://img.shields.io/badge/format-JSONL-0A66C2?style=for-the-badge)
+![Examples](https://img.shields.io/badge/examples-30,889-2EA44F?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/🤗_datasets-compatible-FFD21E?style=for-the-badge)
 
 </div>
 
 ---
 
-## 📊 Sayılar
+## 📊 Statistics
 
-| Bölüm | Örnek |
+| Split | Examples |
 |---|---:|
-| 🏋️ Eğitim | 28.635 |
-| 🧪 Doğrulama | 1.597 |
+| 🏋️ Train | 28,635 |
+| 🧪 Validation | 1,597 |
 | 🎯 Test: Dimer Mermer | 520 |
-| 🎯 Test: grup şirketleri | 137 |
+| 🎯 Test: group companies | 137 |
 
-## 📁 Klasörler
+## 📁 Folders
 
-| Klasör | İçerik |
+| Folder | Contents |
 |---|---|
-| `egitim/` | Eğitim dosyaları |
-| `dogrulama/` | Eğitim sırasında ölçüm için; eğitime karıştırmayın |
-| `test/` | Eğitim sonrası son ölçüm; sorular ve yakın kopyaları eğitim verisinde yoktur |
-| `kaynak_bilgileri/` | Örneklerin dayandığı doğrulanmış bilgiler ve kaynak linkleri |
+| `egitim/` | Training files |
+| `dogrulama/` | Validation during training; do not mix into training data |
+| `test/` | Final post-training evaluation; questions and near-duplicates are absent from training data |
+| `kaynak_bilgileri/` | Verified facts and source links that the examples are based on |
 
-### Test Setleri
+### Test Sets
 
-- `test_seti.jsonl`: Dimer Mermer (520 soru)
-- `test_seti_grup.jsonl`: Dimin Madencilik, D Mineral, Difer Enerji, Dirisa İnşaat ve Dimer Grup (137 soru)
+- `test_seti.jsonl`: Dimer Mermer (520 questions)
+- `test_seti_grup.jsonl`: Dimin Madencilik, D Mineral, Difer Enerji, Dirisa İnşaat and Dimer Group (137 questions)
 
-Her soruda `beklenen` cevap, cevapta geçmesi gereken `beklenen_sayilar` ve kaynak `bilgi_idleri` bulunur. Grup test setinde iki özel soru tipi vardır:
+Each question includes the `beklenen` (expected) answer, `beklenen_sayilar` (numbers that must appear in the answer) and source `bilgi_idleri` (fact IDs). The group test set contains two special question types:
 
-- **`bilinmeyen`**: Model uydurmamalı, ilgili şirketin resmi kanalına yönlendirmelidir.
-- **`celiskili`**: Kaynaklar çeliştiği için model kesin değer vermemelidir.
+- **`bilinmeyen`** (unknown): The model must not fabricate and should redirect to the company's official channel.
+- **`celiskili`** (conflicting): Sources disagree, so the model must not give a definitive value.
 
-## 🧾 Biçimler
+## 🧾 Formats
 
-Aynı veri dört biçimde sunulur. Eğitim aracınıza uygun **tek bir biçim** seçin:
+The same data is provided in four formats. Pick **one format** that matches your training tool:
 
-| Dosya | Yapı | Uygun araçlar |
+| File | Structure | Suitable tools |
 |---|---|---|
-| `chat_*.jsonl` ⭐ | `{"messages":[{"role":"system"},{"role":"user"},{"role":"assistant"}]}` | Unsloth, Hugging Face TRL, Axolotl, OpenAI fine-tuning (**önerilen**) |
-| `sharegpt_*.jsonl` | `{"system","conversations":[{"from":"human"},{"from":"gpt"}]}` | LLaMA-Factory ve ShareGPT biçimli araçlar |
-| `instruction_*.jsonl` | `{"instruction","input","output","system"}` (Alpaca) | Alpaca biçimli araçlar (çok turlu sohbetler hariç: 27.555 / 1.559) |
-| `kayitlar_*.jsonl` | Mesajlar + şirket, soru tipi, kaynak URL, güven | Analiz ve filtreleme; doğrudan eğitim için değil |
+| `chat_*.jsonl` ⭐ | `{"messages":[{"role":"system"},{"role":"user"},{"role":"assistant"}]}` | Unsloth, Hugging Face TRL, Axolotl, OpenAI fine-tuning (**recommended**) |
+| `sharegpt_*.jsonl` | `{"system","conversations":[{"from":"human"},{"from":"gpt"}]}` | LLaMA-Factory and ShareGPT-style tools |
+| `instruction_*.jsonl` | `{"instruction","input","output","system"}` (Alpaca) | Alpaca-style tools (multi-turn chats excluded: 27,555 / 1,559) |
+| `kayitlar_*.jsonl` | Messages + company, question type, source URL, confidence | Analysis and filtering; not for direct training |
 
-## 🚀 Kullanım Örneği
+## 🚀 Quick Start
 
 ```python
 from datasets import load_dataset
@@ -66,20 +66,20 @@ ds = load_dataset("json", data_files={
 })
 ```
 
-## 💡 Eğitim Notları
+## 💡 Training Notes
 
-- Her örnekte aynı sistem mesajı vardır; eğitilen modeli kullanırken de aynı sistem mesajını verin.
-- Kaybı yalnızca asistan cevaplarından hesaplayın (sistem mesajı tokenların yaklaşık %66'sı).
-- 1–2 epoch genellikle yeterlidir.
-- Kaynaklar arası çelişkilerde (kuruluş yılı, ihracat ülke sayısı vb.) cevaplar kesin değer yerine aralık verir veya çelişkiyi açıkça belirtir. Liste: `kaynak_bilgileri/dimer_mermer_celiskiler.json`.
-- Dönemsel bilgiler (yönetim değişiklikleri gibi) kronolojik olarak verilir.
+- Every example uses the same system prompt; use the same system prompt at inference time.
+- Compute loss only on assistant responses (the system prompt is ~66% of tokens).
+- 1–2 epochs are usually sufficient.
+- Where sources conflict (founding year, number of export countries, etc.), answers give a range or explicitly state the conflict. See `kaynak_bilgileri/dimer_mermer_celiskiler.json`.
+- Time-dependent facts (such as management changes) are given chronologically.
 
 > [!NOTE]
-> Veri seti, şirketlerin kamuya açık kaynaklarından derlenmiştir. Şirket bilgilerinin güncelliği için resmi kanallar esas alınmalıdır.
+> The dataset is compiled from the companies' publicly available sources. Official channels should be considered authoritative for up-to-date company information.
 
-## 📄 Lisans
+## 📄 License
 
-Tüm hakları saklıdır. Bu depo yalnızca inceleme ve portfolyo amacıyla yayınlanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+All rights reserved. This repository is published for viewing and portfolio purposes only. See [LICENSE](LICENSE) for details.
 
 ---
 
