@@ -1,0 +1,273 @@
+{
+  "kurulus_yili": {
+    "aciklama": "Şirketin faaliyete başladığı yıl",
+    "degerler": {
+      "1987": [
+        "DM00208",
+        "DM00226",
+        "DM00496",
+        "DM00504",
+        "DGR00132",
+        "DGR00169",
+        "DM00214",
+        "DM00218",
+        "DM00228",
+        "DM00288",
+        "DM00401"
+      ],
+      "1986": [
+        "DM00330",
+        "DM00429",
+        "DGR00204"
+      ],
+      "1988": [
+        "DM00474",
+        "DM00479",
+        "DGR00007",
+        "DGR00061",
+        "DGR00153",
+        "DM00644",
+        "DM00608"
+      ]
+    },
+    "karar": "INCELEME BEKLIYOR",
+    "egitimde_uygulanan": "Eğitim cevaplarında \"1980'lerin sonunda (kaynaklara göre 1986-1988 arasında)\" olarak yazıldı.",
+    "arastirma_20261209": "dimer.com.tr/kurumsal/dimer-kimdir-/1: 'Dimer Mermer yolculuğumuz, 1986 yılında ocakçılık yaparak başladı.'; dimer.com.tr/kurumsal/baskandan-mesaj/2: 'Dimer A.Ş. kuruluşunu 1986 yılında gerçekleştirmiştir.'; dimergrup.com/kurumsal: 'yolculuğumuz 1988 yılında Ocak İşletmeciliği yaparak başlamıştır.' Katalog ve Ekonomi Gazetesi 1987 diyor. Çelişki resmi sitelerde de sürüyor.",
+    "arastirma_20261209_ek": "EMIS: Dimer Mermer A.Ş. tescil tarihi 12 Şubat 1988 (DGR00253). Olası açıklama: faaliyet 1986'da başladı, şirket 1988'de tescil edildi; şirket teyidi gerekir."
+  },
+  "ihracat_ulke_sayisi": {
+    "aciklama": "İhracat yapılan ülke sayısı",
+    "degerler": {
+      "64": [
+        "DM00247",
+        "DM00269",
+        "DM00294",
+        "DM00342"
+      ],
+      "60": [
+        "DM00247",
+        "DM00269",
+        "DM00397",
+        "DM00434"
+      ],
+      "70": [
+        "DM00343",
+        "DM00419",
+        "DM00477",
+        "DM00610",
+        "DM00658",
+        "DGR00009",
+        "DGR00064",
+        "DGR00119",
+        "DGR00144",
+        "DGR00154"
+      ]
+    },
+    "karar": "INCELEME BEKLIYOR",
+    "egitimde_uygulanan": "Eğitim cevaplarında \"60'ı aşkın ülke\" olarak yazıldı.",
+    "arastirma_20261209": "Her iki güncel resmi site '70'e yakın ülke' diyor (dimergrup.com/kurumsal, dimer.com.tr/kurumsal/dimer-kimdir-/1, dimer.com.tr/kurumsal/ihracat/6). 60 ve 64 eski katalog/kaynaklardan. Şirket teyidiyle '70'e yakın'a geçilmesi önerilir; '60'ı aşkın' ifadesi yanlış değildir."
+  },
+  "merkez_kapi_no": {
+    "aciklama": "Merkez (Dimer Plaza) kapı numarası",
+    "degerler": {
+      "140/1": [
+        "DM00305",
+        "DM00365",
+        "DM00686",
+        "DGR00211"
+      ],
+      "162/C": [
+        "DM00482",
+        "DGR00046",
+        "DM00300",
+        "DM00544",
+        "DM00549",
+        "DM00572",
+        "DIM00095",
+        "DIM00220",
+        "DIM00434"
+      ]
+    },
+    "karar": "INCELEME BEKLIYOR",
+    "egitimde_uygulanan": "Eğitim cevaplarında kapı numarası adresten çıkarıldı (Dimin Madencilik'in aynı binadaki Diyarbakır ofisi dahil).",
+    "arastirma_20261209": "dimer.com.tr/iletisim/dimer-plaza-merkez/1: 'Fırat Mah. Urfa Bulvarı No:140/1 (Adres Kodu:2092657234)'; dimergrup.com/bize-ulasin: 'Dimer Plaza No: 162/C'; dimin.com.tr/iletisim: 'Urfa Bulv. No:162/C'. Resmi siteler birbiriyle çelişiyor.",
+    "arastirma_20261209_ek": "EMIS kaydı da 'Urfa Bulvari No:140-1' diyor; 162/C dimergrup.com/bize-ulasin ve dimin.com.tr'de geçiyor."
+  },
+  "yonetim_kurulu_baskani": {
+    "aciklama": "Yönetim kurulu başkanı (Dimer Mermer A.Ş. / Dimer Grup / TÜMMER ayrımı kaynaklarda net değil)",
+    "degerler": {
+      "MehmetLatifTürk": [
+        "DM00372",
+        "DM00437"
+      ],
+      "RaifTürk": [
+        "DM00436",
+        "DM00468",
+        "DM00580"
+      ],
+      "LatifTürk": [
+        "DM00437",
+        "DM00469"
+      ]
+    },
+    "karar": "ÇÖZÜLDÜ (dönem farkı) – 09.12.2026 araştırması",
+    "egitimde_uygulanan": "Cevaplar bu kronolojiyi veriyor (153 örnek yeniden yazıldı).",
+    "arastirma_20261209": "Her iki resmi sitede başkan mesajı 'Raif TÜRK, Dimer Grup Yönetim Kurulu Başkanı' imzalı; dimer.com.tr/haber/aci-kayibimiz/25 (20.10.2022) Raif Türk'ün vefatını duyuruyor, yani imzalar vefat öncesinden kalma. Sonraki başkanı adıyla veren resmi sayfa bulunamadı; Ekonomi Gazetesi (Ocak 2025) ve Ekonomim (Haziran 2024) Latif Türk'ü Dimer Mermer YKB olarak anıyor.",
+    "cozum": "Raif Türk 20 Ekim 2022'deki vefatına kadar Dimer Grup Yönetim Kurulu Başkanıydı; Latif Türk o dönemde başkan yardımcısıydı. 2024 ve sonrası kaynaklar (TMMOB 09.09.2024 – DGR00250; Ekonomi Gazetesi Ocak 2025; Amida Haber 19.06.2026 – DGR00251) Latif Türk'ü Yönetim Kurulu Başkanı olarak verir."
+  },
+  "irak_ofisi_adresi": {
+    "aciklama": "Irak (Erbil) ofisi kapı numarası",
+    "degerler": {
+      "285": [
+        "DM00304",
+        "DM00548",
+        "DM00565"
+      ],
+      "52": [
+        "DM00371",
+        "DM00485",
+        "DGR00055"
+      ],
+      "7 (Empair World T-3, Kat 9)": [
+        "https://www.dimer.com.tr/iletisim/irak-ofis/15"
+      ]
+    },
+    "karar": "INCELEME BEKLIYOR",
+    "egitimde_uygulanan": "Eğitim cevaplarında adres '100 mt. Street, Erbil, Irak' olarak verilir; bina/kapı numarası verilmez ve açık adresin h.seker@dimer.com.tr veya 0 750 359 23 22 üzerinden teyit edilmesi önerilir.",
+    "arastirma_20261209": "dimer.com.tr/iletisim/irak-ofis/15: '100 Mt. Street Empair World T-3 Floor:9 No: 7 Erbil/Iraq'; dimergrup.com/bize-ulasin: 'Behind of Toyota Car Wital Wilage No: 52'; katalog: 'Italian City No: 285'. Üç farklı adres. Ortak: 100 mt. Street, Erbil; h.seker@dimer.com.tr; 0 750 359 23 22."
+  },
+  "katalog_kopya_tablolar": {
+    "aciklama": "Katalogda farklı ürünler için birebir aynı teknik tablo basılmış (muhtemel dizgi hatası).",
+    "gruplar": {
+      "Amedian Beige": [
+        "Koky Beige"
+      ],
+      "Koky Beige": [
+        "Amedian Beige"
+      ],
+      "Brown Espera": [
+        "Light Emperador"
+      ],
+      "Light Emperador": [
+        "Brown Espera"
+      ],
+      "Elios Beige": [
+        "Elios Grey"
+      ],
+      "Elios Grey": [
+        "Elios Beige"
+      ]
+    },
+    "karar": "INCELEME BEKLIYOR — değerler kullanılıyor ama şirketten teyit edilmeli"
+  },
+  "makul_olmayan_degerler": {
+    "aciklama": "Fiziksel olarak makul olmayan katalog değerleri",
+    "bilgiler": [
+      {
+        "id": "DM00032",
+        "bilgi": "Amedian Beige doğal taşının birim hacim ağırlığı (Unit Volume Weight (g/cm3)) değeri Dimer Mermer kataloğunda 4 olarak verilmiştir.",
+        "notlar": [
+          "makul_degil: 4.0 beklenen 2.0-3.3",
+          "katalogda_kopya_tablo: Koky Beige ile birebir ayni tablo — sirketten teyit edilmeli"
+        ]
+      },
+      {
+        "id": "DM00120",
+        "bilgi": "Koky Beige doğal taşının Birim Hacim Ağırlığı (Unit Volume Weight) değeri Dimer Mermer kataloğunda 4 g/cm3 olarak verilmiştir.",
+        "notlar": [
+          "makul_degil: 4.0 beklenen 2.0-3.3",
+          "katalogda_kopya_tablo: Amedian Beige ile birebir ayni tablo — sirketten teyit edilmeli"
+        ]
+      },
+      {
+        "id": "DM00135",
+        "bilgi": "Koky Beige doğal taşının Birim Hacim Ağırlığı (Unit Volume Weight (g/cm3)) değeri Dimer Mermer kataloğunda 4 g/cm3 olarak verilmiştir.",
+        "notlar": [
+          "makul_degil: 4.0 beklenen 2.0-3.3",
+          "katalogda_kopya_tablo: Amedian Beige ile birebir ayni tablo — sirketten teyit edilmeli"
+        ]
+      }
+    ],
+    "karar": "Eğitimde KULLANILMIYOR"
+  },
+  "dimin_genel_muduru": {
+    "aciklama": "Dimin Madencilik genel müdürü",
+    "degerler": {
+      "İlhan Poyraz (2021-2023)": [
+        "DIM00041",
+        "DIM00163"
+      ],
+      "Metin Demir (2024)": [
+        "DIM00144"
+      ],
+      "Melih Seçilmiş (Haziran 2026)": [
+        "DIM00481"
+      ]
+    },
+    "karar": "ÇÖZÜLDÜ (dönem farkı)",
+    "egitimde_uygulanan": "Tarihsiz cümleler dönemli yazıldı (55 örnek)."
+  },
+  "dplaj_konut_sayisi": {
+    "aciklama": "D'Plaj / D Plaj Evleri konut sayısı ve teslim",
+    "degerler": {
+      "52 konut, Temmuz 2018 (Emlakjet)": [
+        "DIR00009",
+        "DIR00011"
+      ],
+      "53 konut (+2020 36 daire 2. etap) (Guncelprojebilgileri)": [
+        "DIR00033",
+        "DIR00060"
+      ]
+    },
+    "karar": "INCELEME BEKLIYOR",
+    "egitimde_uygulanan": "Doğrudan soruda iki değer de kaynağıyla veriliyor."
+  },
+  "dimin_calisan_sayisi": {
+    "aciklama": "Dimin Madencilik çalışan sayısı",
+    "degerler": {
+      "1.200'den fazla (dimin.com.tr ana sayfa)": [
+        "DIM00371",
+        "DIM00385",
+        "DIM00440",
+        "DIM00466",
+        "DIM00369"
+      ],
+      "yaklaşık 500 (dimin.com.tr Hakkımızda, Madencilik Türkiye rehberi)": [
+        "DIM00002",
+        "DIM00225",
+        "DIM00328"
+      ],
+      "450'yi aşkın (dimergrup.com)": [
+        "DIM00323"
+      ],
+      "360 (EMIS, 2026)": [
+        "DIM00386",
+        "DIM00397"
+      ],
+      "Avnik işletmesi: 500'den fazla / 533 / 471 (Haziran 2026)": [
+        "DIM00189",
+        "DIM00419",
+        "DIM00479"
+      ]
+    },
+    "karar": "INCELEME BEKLIYOR",
+    "egitimde_uygulanan": "Kaynağı belirtilmeden '1.200'den fazla' diyen 23 cevap, iki resmi sayfadaki farkı ve Avnik'teki 471 kişiyi söyleyip info@dimin.com.tr'ye yönlendiren ifadeyle değiştirildi. Kaynağını belirten cevaplar (grup sitesine göre 450'yi aşkın, EMIS'e göre 360 vb.) korundu. Test setlerinde bu konu sorulmuyor."
+  },
+  "dimin_yonetim_kurulu": {
+    "aciklama": "Dimin Madencilik yönetim kurulu",
+    "degerler": {
+      "Kasım 2026 kaydı: Başkan Aziz Erman Türk; Başkan Vekili Didar Avcı; üyeler M. Letif Türk, Fatma Aktaş, İ. H. Kırşan, Abdulnasır Gül, Hasan Yiğit": [
+        "DIM00007",
+        "DIM00349",
+        "DIM00176"
+      ],
+      "Aralık 2026 resmi site: Başkan Fatma Aktaş; Başkan Vekilleri M. Letif Türk ve Didar Avcı; Üye İ. H. Kırşan": [
+        "DIM00482",
+        "DIM00483",
+        "DIM00484"
+      ]
+    },
+    "karar": "ÇÖZÜLDÜ (dönem farkı)",
+    "egitimde_uygulanan": "Kurul üyelerini şimdiki zamanla veren cevaplar güncel listeye göre yazıldı ve önceki hâl 'Kasım 2026'daki kayıtlarda' diye belirtildi. Tarihli kaynaklar (18 Eylül 2021 haberi, Raif Türk'ün okul açılışındaki sözleri) korundu."
+  }
+}
